@@ -3,7 +3,7 @@ const noBtn = document.getElementById("noBtn");
 const message = document.getElementById("message");
 
 yesBtn.onclick = () => {
-    message.innerText = "yey";
+    message.innerText = "SARAP MO";
 };
 
 noBtn.onmouseover = () => {
